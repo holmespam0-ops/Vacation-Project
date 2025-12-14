@@ -1,0 +1,59 @@
+CSS
+
+
+/* Reset default margin, padding, and border */
+body, header, h1, h2, p, section {
+    margin: 20px;
+    padding: 20px 
+    border: 3px, solid, #333;
+}
+
+/* Set background color for the whole page */
+body {
+    background-color: #dbea09;
+    font-family: Arial, sans-serif;
+}
+
+/* Style the header */
+header {
+    background-color: #f72b35;
+    color: #fff;
+    text-align: center;
+    padding: 10px;
+    font-family: Arial, sans-serif;
+}
+
+/* Style the section */
+section {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 30px;
+    background-color: #fff;
+    border-radius: 20px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    
+}
+
+/* Style the headings */
+h1, h2 {
+    color: #333;
+    padding: padding-top 10px; padding-left 20px; 
+    text-align: center;
+    font-size: 25px;
+    font-family: Arial, sans-serif;
+}
+
+/* Style the paragraphs */
+p {
+    font-size: 16px;
+    line-height: 1.5;
+    margin: margin-bottom 10px; margin-left 30px;
+}
+
+/* Style the list */
+ul {
+    list-style: disc;
+    margin: 30px;
+}
+
+
